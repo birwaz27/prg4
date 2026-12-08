@@ -16,6 +16,7 @@ int main() {
     printf("First Number: %d\n", a);
     printf("Second Number: %d\n", b);
     printf("Sum: %d\n", sum);
+    printf("Successful");
 
     return 0;
 }
